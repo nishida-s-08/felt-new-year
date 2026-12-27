@@ -14,6 +14,8 @@ Pick the greeting, the wall and who sits beside the sheep: one of twelve dog bre
 
 There is no account and nothing is uploaded. Send, post and print the cards as you like, for work too.
 
+**Just need a card?** Pick from [28 finished ones](https://nishida-s-08.github.io/felt-new-year/ready/).
+
 ## How it is made
 
 No model files, no photographs and no image generator. The sheep is a list of balls and sticks in [`src/sheep.js`](src/sheep.js). The letters start as ordinary type: each character is drawn on a small canvas, turned into a map of how far every point is from the edge of a stroke, given some thickness, and then covered in wool like everything else.
