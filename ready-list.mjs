@@ -1,9 +1,16 @@
 // そのまま使える年賀状の組み合わせ
 const D = (b, c) => `mate=dog&breed=${b}&coat=${c}`, C = (p, f, e) => `mate=cat&pattern=${p}&fur=${f}&eyes=${e}`
-export const READY = [
+const list = (L) => L.map(([id, words, m, wall]) => ({ id, words, hash: `words=${words}&${m}&wall=${wall}` }))
+export const READY = list([
   ['sheep-akemashite', 'akemashite', 'mate=none', 'red'], ['sheep-kinga', 'kinga', 'mate=none', 'white'], ['sheep-gasho', 'gasho', 'mate=none', 'green'], ['sheep-happy', 'happy', 'mate=none', 'sky'],
   ['shiba-red', 'gasho', D('shiba', 'red'), 'white'], ['shiba-black', 'akemashite', D('shiba', 'black'), 'red'], ['poodle-apricot', 'geishun', D('poodle', 'apricot'), 'sky'], ['poodle-white', 'akemashite', D('poodle', 'white'), 'green'],
   ['chihuahua-tan', 'kinga', D('chihuahua', 'tan'), 'red'], ['dachs-black', 'akemashite', D('dachs', 'black'), 'white'], ['pom-orange', 'gasho', D('pom', 'orange'), 'green'], ['french-pied', 'akemashite', D('french', 'pied'), 'pink'],
   ['schnauzer-pepper', 'kinga', D('schnauzer', 'pepper'), 'white'], ['shihtzu-gold', 'geishun', D('shihtzu', 'gold'), 'red'], ['corgi-red', 'akemashite', D('corgi', 'red'), 'sky'], ['golden-gold', 'kinga', D('golden', 'gold'), 'green'], ['beagle-tri', 'gasho', D('beagle', 'tri'), 'sky'], ['pug-fawn', 'akemashite', D('pug', 'fawn'), 'night'],
   ['cat-tabbywhite', 'akemashite', C('tabbywhite', 'orange', 'green'), 'white'], ['cat-calico', 'kinga', C('calico', 'orange', 'green'), 'green'], ['cat-tuxedo', 'gasho', C('tuxedo', 'black', 'amber'), 'red'], ['cat-tabby', 'akemashite', C('tabby', 'grey', 'amber'), 'pink'], ['cat-black', 'geishun', C('solid', 'black', 'green'), 'white'], ['cat-white', 'kinga', C('solid', 'white', 'blue'), 'red'], ['cat-tortie', 'gasho', C('tortie', 'orange', 'copper'), 'white'], ['cat-siamese', 'geishun', C('point', 'cream', 'blue'), 'sky'], ['cat-orange', 'akemashite', C('tabby', 'orange', 'green'), 'night'], ['cat-patches', 'akemashite', C('patches', 'black', 'amber'), 'sky']
-].map(([id, words, m, wall]) => ({ id, words, hash: `words=${words}&${m}&wall=${wall}` }))
+])
+// 旧正月版（撮るページは lunar/）
+export const MOON = list([
+  ['moon-sheep-lunar', 'lunar', 'mate=none', 'red'], ['moon-sheep-xinnian', 'xinnian', 'mate=none', 'red'], ['moon-sheep-gongxi', 'gongxi', 'mate=none', 'green'], ['moon-sheep-yangnian', 'yangnian', 'mate=none', 'white'],
+  ['moon-shiba', 'xinnian', D('shiba', 'red'), 'white'], ['moon-poodle', 'gongxi', D('poodle', 'apricot'), 'red'], ['moon-corgi', 'lunar', D('corgi', 'red'), 'green'], ['moon-golden', 'lunar', D('golden', 'gold'), 'red'], ['moon-french', 'yangnian', D('french', 'pied'), 'sky'], ['moon-schnauzer', 'gongxi', D('schnauzer', 'pepper'), 'white'], ['moon-pom', 'xinnian', D('pom', 'orange'), 'green'], ['moon-beagle', 'lunar', D('beagle', 'tri'), 'white'],
+  ['moon-cat-calico', 'gongxi', C('calico', 'orange', 'green'), 'red'], ['moon-cat-tuxedo', 'xinnian', C('tuxedo', 'black', 'amber'), 'red'], ['moon-cat-orange', 'lunar', C('tabby', 'orange', 'green'), 'red'], ['moon-cat-tabbywhite', 'yangnian', C('tabbywhite', 'orange', 'green'), 'green'], ['moon-cat-black', 'gongxi', C('solid', 'black', 'green'), 'white'], ['moon-cat-white', 'lunar', C('solid', 'white', 'blue'), 'green'], ['moon-cat-siamese', 'xinnian', C('point', 'cream', 'blue'), 'pink'], ['moon-cat-tabby', 'yangnian', C('tabby', 'grey', 'amber'), 'red']
+])
