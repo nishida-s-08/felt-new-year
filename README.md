@@ -12,7 +12,7 @@ Pick the greeting, the wall and who sits beside the sheep: one of twelve dog bre
 - **Save film** gives an 8 second loop. The sheep tilts its head and flicks its ears.
 - **Send link** opens the same card for somebody else.
 
-There is no account and nothing is uploaded. Send, post and print the cards as you like, for work too.
+There is no account, and your cards are never uploaded. Send, post and print the cards as you like, for work too.
 
 **Lunar New Year is February 6, 2027.** The [Lunar New Year version](https://nishida-s-08.github.io/felt-new-year/lunar/) has red lanterns, mandarins and red envelopes, with 新年快樂, 恭喜發財 and 羊年大吉 ([繁體中文](https://nishida-s-08.github.io/felt-new-year/zh/)).
 
@@ -30,3 +30,5 @@ node build.mjs          # writes site/
 ```
 
 [日本語の説明](README.ja.md) · MIT licence
+
+The hosted page counts visits with [GoatCounter](https://www.goatcounter.com/): page path, title, referring site and screen width, without cookies. Copies you host yourself are not counted.
