@@ -14,6 +14,8 @@
 
 登録はいりません。どこにも送信しません。送る、投稿する、印刷する、どれも自由です。お店や会社の年賀状にも使えます。
 
+**旧正月（2027年2月6日）版**もあります：[英語](https://nishida-s-08.github.io/felt-new-year/lunar/)・[繁体字中国語](https://nishida-s-08.github.io/felt-new-year/zh/)。赤い提灯・みかん・紅包が付きます。
+
 **すぐに送りたい人へ**：[できあがった年賀状 28組](https://nishida-s-08.github.io/felt-new-year/ja/ready/)から選べます。
 
 ## しくみ

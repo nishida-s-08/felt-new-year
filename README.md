@@ -14,6 +14,8 @@ Pick the greeting, the wall and who sits beside the sheep: one of twelve dog bre
 
 There is no account and nothing is uploaded. Send, post and print the cards as you like, for work too.
 
+**Lunar New Year is February 6, 2027.** The [Lunar New Year version](https://nishida-s-08.github.io/felt-new-year/lunar/) has red lanterns, mandarins and red envelopes, with 新年快樂, 恭喜發財 and 羊年大吉 ([繁體中文](https://nishida-s-08.github.io/felt-new-year/zh/)).
+
 **Just need a card?** Pick from [28 finished ones](https://nishida-s-08.github.io/felt-new-year/ready/).
 
 ## How it is made
